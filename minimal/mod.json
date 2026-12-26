@@ -1,17 +1,14 @@
 {
-	"geode": "{{ geode }}",
+	"geode": "v5.0.0",
 	"gd": {
-		"win": "2.2091",
-		"android": "2.2091",
-		"mac": "2.2091",
-		"ios": "2.2091"
+		"win": "*",
+		"android": "*",
+		"mac": "*",
+		"ios": "*"
 	},
-	"id": "{{ id }}",
-	"name": "{{ name }}",
-	"version": "{{ version }}",
-	"developer": "{{ developer }}",
-	"description": "{{ description }}",
-	"dependencies": {
-		"geode.node-ids": ">=v1.23.3"
-	}
+	"id": "user.cbf_precision_counter",
+	"name": "CBF Precision Counter",
+	"version": "v1.0.0",
+	"developer": "User",
+	"description": "Subframe CBF window analyzer up to double machine precision (1e-15s)"
 }
